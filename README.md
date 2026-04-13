@@ -57,6 +57,22 @@ Sections include:
 npm install -g @cyclonedx/cdxgen
 ```
 
+To reduce install size and skip optional binary plugins, you can install cdxgen
+with:
+
+```shell
+npm install --omit=optional -g @cyclonedx/cdxgen
+```
+
+This lighter install keeps the main CLI available, but plugin-backed
+capabilities will be unavailable. This includes features such as:
+
+- c/c++ plugin-assisted analysis
+- Python atom-based usage detection
+- evinse
+- obom
+- container SBOM support
+
 To run cdxgen without installing (hotloading), use the [pnpm dlx](https://pnpm.io/cli/dlx) command.
 
 ```shell
